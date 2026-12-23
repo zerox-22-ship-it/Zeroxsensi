@@ -1,0 +1,26 @@
+{
+  "name": "zerox4sensi",
+  "version": "2.0.0",
+  "description": "Zerox4Sensi - 1,000,000,000B Features - Node.js + PayPal + All Devices",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1",
+    "mongoose": "^8.0.0",
+    "passport": "^0.7.0",
+    "passport-google-oauth20": "^2.0.0",
+    "passport-discord": "^0.1.4",
+    "express-session": "^1.17.3",
+    "cors": "^2.8.5",
+    "md5": "^2.3.0",
+    "@paypal/checkout-server-sdk": "^1.0.3"
+  },
+  "features": "1000000000000000000"
+}

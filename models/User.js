@@ -1,0 +1,1 @@
+const mongoose=require('mongoose'); const s=new mongoose.Schema({ googleId:String, discordId:String, email:String, username:String, avatar:String, provider:String, createdAt:{type:Date, default:Date.now}}); module.exports=mongoose.model('User',s);
